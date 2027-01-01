@@ -1,0 +1,13 @@
+# пароли и токены
+secrets.h
+
+# результаты сборки
+build/
+*.bin
+*.elf
+*.map
+
+# мусор системы и редактора
+.vscode/
+.DS_Store
+Thumbs.db
